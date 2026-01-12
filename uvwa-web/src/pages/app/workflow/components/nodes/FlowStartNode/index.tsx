@@ -1,7 +1,7 @@
 import IconFont from '@/components/icon-font';
 import NodeResizeControl from '@/pages/app/workflow/components/node-resize-control';
 import NodeWrapper from '@/pages/app/workflow/components/node-wrapper';
-import { getVariableTypeLabel } from '@/pages/app/variables';
+import { getVariableTypeLabel } from '@/pages/app/workflow/variables';
 import { FlowNode, StartNode } from '@/types/app.types';
 import { Handle, Position } from '@xyflow/react';
 import { Flex, Space, theme } from 'antd';

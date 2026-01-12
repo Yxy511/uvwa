@@ -1,7 +1,7 @@
 import IconFont from '@/components/icon-font';
 import VariableAvailableSelect from '@/components/variable-available-select';
 import { COMPARE_OPERATOR_TYPES } from '@/constants/app';
-import { AvailableVariable } from '@/pages/app/variables';
+import { AvailableVariable } from '@/pages/app/workflow/variables';
 import { Case } from '@/types/app.types';
 import { DeleteOutlined, PlusOutlined } from '@ant-design/icons';
 import { Button, Card, Divider, Flex, Form, Input, Select, theme } from 'antd';

@@ -1,5 +1,5 @@
 import { getAppSpec, updateAppSpec } from '@/api/app.api';
-import { NODE_TYPE, NodeDefineTypes } from '@/pages/app/nodeTypes';
+import { NODE_TYPE, NodeDefineTypes } from '@/pages/app/workflow/nodeTypes';
 import { getAllChildrenIds, sortNodes } from '@/pages/app/util';
 import { FlowEdge, FlowNode } from '@/types/app.types';
 import { newId } from '@/utils/id';

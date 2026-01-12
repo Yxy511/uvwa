@@ -115,7 +115,7 @@
     border-color: var(--xy-theme-edge-hover);
     width: 16px;
     height: 16px;
-    background-image: url('../../../public/node-hanle-hovered.svg');
+    background-image: url('../../../../public/node-hanle-hovered.svg');
     background-size: 10px 10px;
     background-position: center;
     background-repeat: no-repeat;

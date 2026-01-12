@@ -1,5 +1,5 @@
 import IconFont from '@/components/icon-font';
-import { NodeDefineTypes } from '@/pages/app/nodeTypes';
+import { NodeDefineTypes } from '@/pages/app/workflow/nodeTypes';
 import { cloneNode, deleteNode, extendNode, setHoveredNodeId } from '@/stores/app-flow.store';
 import { FlowNode } from '@/types/app.types';
 import { CopyOutlined, DeleteOutlined, DownCircleOutlined, EllipsisOutlined, UpCircleOutlined } from '@ant-design/icons';

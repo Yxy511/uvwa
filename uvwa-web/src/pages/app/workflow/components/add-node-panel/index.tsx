@@ -1,5 +1,5 @@
 import IconFont from '@/components/icon-font';
-import { NodeDefineTypes } from '@/pages/app/nodeTypes';
+import { NodeDefineTypes } from '@/pages/app/workflow/nodeTypes';
 import { CaretDownOutlined, CaretRightOutlined } from '@ant-design/icons';
 import { Flex } from 'antd';
 import React, { useMemo, useState } from 'react';

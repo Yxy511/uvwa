@@ -4,7 +4,7 @@ import {
   VARIABLE_TYPE_RULES_MAP,
   VARIABLE_TYPES,
 } from '@/constants/app';
-import { NodeDefineTypes } from '@/pages/app/nodeTypes';
+import { NodeDefineTypes } from '@/pages/app/workflow/nodeTypes';
 import { FlowEdge, FlowNode, Variable, VariableKind, VariableNode } from '@/types/app.types';
 import { Node } from '@xyflow/react';
 

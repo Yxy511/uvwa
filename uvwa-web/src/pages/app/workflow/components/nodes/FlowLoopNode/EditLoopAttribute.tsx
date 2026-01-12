@@ -1,5 +1,5 @@
 import VariableAvailableSelect from '@/components/variable-available-select';
-import { getAvailableVariables } from '@/pages/app/variables';
+import { getAvailableVariables } from '@/pages/app/workflow/variables';
 import { flowSpecState } from '@/stores/app-flow.store';
 import { FlowEdge, LoopNode, FlowNode } from '@/types/app.types';
 import { Card, Flex, Form, Input, Select } from 'antd';

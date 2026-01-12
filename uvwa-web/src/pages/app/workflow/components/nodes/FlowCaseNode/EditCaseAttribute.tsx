@@ -1,4 +1,4 @@
-import { getAvailableVariables } from '@/pages/app/variables';
+import { getAvailableVariables } from '@/pages/app/workflow/variables';
 import { flowSpecState } from '@/stores/app-flow.store';
 import { Case, CaseNode, FlowEdge, FlowNode } from '@/types/app.types';
 import { newId } from '@/utils/id';

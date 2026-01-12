@@ -6,10 +6,10 @@ import { useSnapshot } from 'valtio';
 
 import IconFont from '@/components/icon-font';
 import ResizablePanel from '@/components/resizable-panel';
-import { NodeDefineTypes } from '@/pages/app/nodeTypes';
+import { NodeDefineTypes } from '@/pages/app/workflow/nodeTypes';
 import { flowEditorState, updateNode } from '@/stores/app-flow.store';
 import { FlowNode } from '@/types/app.types';
-import styles from './styles.less';
+import styles from './index.module.less';
 
 const { TextArea } = Input;
 const { useToken } = theme;

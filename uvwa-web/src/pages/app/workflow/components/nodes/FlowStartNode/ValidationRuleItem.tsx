@@ -1,4 +1,4 @@
-import { getAvailableRules, getDefaultErrorMessage } from '@/pages/app/variables';
+import { getAvailableRules, getDefaultErrorMessage } from '@/pages/app/workflow/variables';
 import { MinusCircleOutlined } from '@ant-design/icons';
 import type { FormInstance } from 'antd';
 import { Button, Flex, Form, Input, List, Select, theme } from 'antd';

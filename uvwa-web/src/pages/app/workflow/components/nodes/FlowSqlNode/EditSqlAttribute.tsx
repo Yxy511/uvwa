@@ -2,7 +2,7 @@ import MonacoEditor from '@/components/monaco-editor';
 import VariableAvailableSelect from '@/components/variable-available-select';
 import VariableTypeSelect from '@/components/variable-type-select';
 import { VARIABLE_TYPES } from '@/constants/app';
-import { getAvailableVariables } from '@/pages/app/variables';
+import { getAvailableVariables } from '@/pages/app/workflow/variables';
 import { flowSpecState } from '@/stores/app-flow.store';
 import { FlowEdge, FlowNode, SqlNode } from '@/types/app.types';
 import { DeleteOutlined, PlusOutlined } from '@ant-design/icons';

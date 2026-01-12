@@ -28,7 +28,7 @@
         <if test="query.folderId != null">
             AND folder_id = #{query.folderId}
         </if>
-        <if test="query.appType != null">
+        <if test="query.appType != null and query.appType != 0">
             AND app_type = #{query.appType}
         </if>
         <if test="query.name != null and query.name != ''">
@@ -99,7 +99,7 @@
     <select id="getSpec">
         SELECT spec
         FROM app
-        WHERE app_id = #{appId}
+        WHERE id = #{appId}
         AND tenant_id = #{tenantId}
         AND workspace_id = #{workspaceId}
     </select>

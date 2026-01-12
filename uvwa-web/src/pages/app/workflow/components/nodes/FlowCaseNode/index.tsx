@@ -17,7 +17,7 @@ import styles from './styles.less';
 
 import IconFont from '@/components/icon-font';
 import NodeWrapper from '@/pages/app/workflow/components/node-wrapper';
-import { getVariableInfoById } from '@/pages/app/variables';
+import { getVariableInfoById } from '@/pages/app/workflow/variables';
 import { flowSpecState } from '@/stores/app-flow.store';
 import { Case, CaseNode, FlowNode } from '@/types/app.types';
 import { useSnapshot } from 'valtio';

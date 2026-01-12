@@ -1,5 +1,5 @@
 import FolderTree from '@/pages/app/components/app-folder';
-import AppSearch from '@/pages/app/components/app-search';
+import Search from '@/pages/app/components/app-search';
 import AppTable from '@/pages/app/components/app-table';
 import { fetchApps, fetchTags } from '@/stores/app.store';
 import { Flex, Splitter } from 'antd';
@@ -22,7 +22,7 @@ const FlowListPage: React.FC = () => {
         </Splitter.Panel>
         <Splitter.Panel>
           <Flex vertical gap={10} style={{ margin: '5px 10px 0px 10px' }}>
-            <AppSearch />
+            <Search />
             <AppTable />
           </Flex>
         </Splitter.Panel>

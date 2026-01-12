@@ -7,9 +7,9 @@ import { Button, Divider, Flex, Form, Input, Segmented, Select, Space } from 'an
 import React, { useMemo, useState } from 'react';
 import { useSnapshot } from 'valtio';
 
-const { Search } = Input;
+const { Search: AppSearch } = Input;
 
-const AppSearch: React.FC = () => {
+const Search: React.FC = () => {
   const [form] = Form.useForm();
   const snap = useSnapshot(appState);
   const [tagOpen, setTagOpen] = useState(false);
@@ -106,4 +106,4 @@ const AppSearch: React.FC = () => {
   );
 };
 
-export default AppSearch;
+export default Search;

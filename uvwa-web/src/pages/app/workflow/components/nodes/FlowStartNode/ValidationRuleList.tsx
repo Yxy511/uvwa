@@ -1,4 +1,4 @@
-import { getAvailableRules, getDefaultErrorMessage } from '@/pages/app/variables';
+import { getAvailableRules, getDefaultErrorMessage } from '@/pages/app/workflow/variables';
 import { PlusOutlined } from '@ant-design/icons';
 import { Button, Form } from 'antd';
 import React from 'react';

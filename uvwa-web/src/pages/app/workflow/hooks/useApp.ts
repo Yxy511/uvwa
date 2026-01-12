@@ -1,4 +1,4 @@
-import { NodeDefineTypes } from '@/pages/app/nodeTypes';
+import { NodeDefineTypes } from '@/pages/app/workflow/nodeTypes';
 import { getAllChildrenIds, getNodeAbsolutePosition } from '@/pages/app/util';
 import {
   flowSpecState,

@@ -5,8 +5,8 @@ import { addNode, fetchAppSpec, flowSpecState, initSubscribe } from '@/stores/ap
 import ActionBar from '@/pages/app/workflow/components/action-bar';
 import AttributePanel from '@/pages/app/workflow/components/attribute-panel';
 import ContextMenu from '@/pages/app/workflow/components/context-menu';
-import { useApp } from '@/pages/app/hooks/useApp';
-import { NODE_TYPE, NodeDefineTypes } from '@/pages/app/nodeTypes';
+import { useApp } from '@/pages/app/workflow/hooks/useApp';
+import { NODE_TYPE, NodeDefineTypes } from '@/pages/app/workflow/nodeTypes';
 import { App } from '@/types/app.types';
 import { CaretRightOutlined, ClockCircleOutlined, LeftOutlined, PicRightOutlined, SafetyOutlined } from '@ant-design/icons';
 import {
@@ -24,7 +24,7 @@ import { Badge, Button, Divider, Drawer, Flex, theme, Tooltip, Typography } from
 import dayjs from 'dayjs';
 import React, { memo, useCallback, useEffect, useMemo, useState } from 'react';
 import { useSnapshot } from 'valtio';
-import '../xy-theme.css';
+import './xy-theme.css';
 import ZoomBar from './components/zoom-bar';
 import RedoBar from '@/pages/app/workflow/components/redo-bar';
 

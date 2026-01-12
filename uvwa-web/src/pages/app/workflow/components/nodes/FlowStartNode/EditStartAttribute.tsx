@@ -4,7 +4,7 @@ import { Button, Flex, List, Space, theme } from 'antd';
 import './styles.less';
 
 import EditStartDialog from '@/pages/app/workflow/components/nodes/FlowStartNode/EditStartDialog';
-import { getVariableTypeLabel } from '@/pages/app/variables';
+import { getVariableTypeLabel } from '@/pages/app/workflow/variables';
 import { FlowNode, StartNode, Variable } from '@/types/app.types';
 import { useState } from 'react';
 
